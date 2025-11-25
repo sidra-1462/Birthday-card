@@ -1,0 +1,54 @@
+body{
+    background-image: url(./sparkle.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+img{
+    width: 270px;
+    filter: grayscale();
+    border-radius: 8px;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    margin-top: 140px;
+}
+.wish{
+ background-color: rgb(171, 250, 82);
+    text-align: center;
+    padding:20px;
+    border-radius: 8%;
+    margin-left: 10px;
+}
+#CAKE{
+    height: 400px;
+    width: 400px;
+    border-radius: 5%;
+}
+h1{
+    background-color: rgb(185, 207, 124);
+    font-family: Garamond;
+  font-size: 60px;
+margin: 25px;
+}
+
+h2{
+    background-color: rgb(190, 139, 186);
+    padding: 20px;
+    margin: 25px;
+    margin-top: 20px;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+p{ 
+    background-color: aliceblue;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 15px;
+    margin: 25px;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+img:hover{
+    filter: none;
+}
